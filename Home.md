@@ -1,3 +1,3 @@
 Welcome to the Lasius wiki!
 ***
-Other Supported Languages: [Deutsch](https://github.com/tegonal/Lasius/wiki/DE:Home)
+Switch Language: [DE](https://github.com/tegonal/Lasius/wiki/DE:Home)
