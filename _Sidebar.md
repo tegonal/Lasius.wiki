@@ -1,13 +1,13 @@
 # EN
-* [Home](./Home.md)
-  * [Tags and Tag-Groups](./Tags.md)
-  * [Manage Organizations](./Organizations.md)
-  * [Manage Projects](./Projects.md)
+* [Home](.%2FHome)
+  * [Tags and Tag-Groups](.%2FTags)
+  * [Manage Organizations](.%2FOrganizations)
+  * [Manage Projects](.%2FProjects)
   * [Statistics](./Statistics.md)
 
 # DE
-* [Startseite](./DE:Home.md)
-  * [Tag und Tag-Gruppen](./DE:Tags.md)
-  * [Organisationen verwalten](./DE:Organizations.md)
-  * [Projekte verwalten](./DE:Projects.md)
+* [Startseite](.%2FDE%3AHome)
+  * [Tag und Tag-Gruppen](.%2FDE%3ATags)
+  * [Organisationen verwalten](.%2FDE%3AOrganizations)
+  * [Projekte verwalten](.%2FDE%3AProjects)
   * [Statistiken](./DE:Statistics.md)
