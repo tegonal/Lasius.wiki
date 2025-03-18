@@ -1,2 +1,2 @@
 ***
-Switch Language: [DE](.%2FDE%3ATags)
+Switch Language: [DE](DE%3ATags)
