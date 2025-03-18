@@ -1,2 +1,2 @@
 ***
-Andere Sprache wählen: [EN](%2FOrganizations)
+Andere Sprache wählen: [EN](Organizations)

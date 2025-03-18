@@ -1,2 +1,2 @@
 ***
-Switch Language: [DE](.%2FDE%3AOrganizations)
+Switch Language: [DE](DE%3AOrganizations)
