@@ -12,6 +12,7 @@ Deshalb muss aktuell nach dem Anpassen der Konfiguration in der Datenbank der La
 Lasius unterstützt das Auslesen von [Plane](https://plane.so/) Issues.
 
 Dazu muss in die Tabelle `PlaneConfig` ein Eintrag mit dem folgenden JSON Schema erstellt/hinzugefügt werden:
+
 ```json
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
@@ -147,6 +148,7 @@ Dazu muss in die Tabelle `PlaneConfig` ein Eintrag mit dem folgenden JSON Schema
 ```
 
 Hier ein Beispiel-Kommando:
+
 ```mongosh
   db.PlaneConfig.insertOne({
 	"name" : "Plane Integration",
@@ -189,6 +191,7 @@ Hier ein Beispiel-Kommando:
 Lasius unterstützt das Auslesen von [Gitlab](https://gitlab.com/) Issues aus der SaaS oder eine eigens gehosteten Gitlab Instanz.
 
 Dazu muss in die Tabelle `GitlabConfig` ein Eintrag mit dem folgenden JSON Schema erstellt/hinzugefügt werden:
+
 ```json
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
@@ -317,6 +320,7 @@ Dazu muss in die Tabelle `GitlabConfig` ein Eintrag mit dem folgenden JSON Schem
 ```
 
 Hier ein Beispiel-Kommando:
+
 ```mongosh
   db.GitlabConfig.insertOne({
 	"_id" : "63031f5b6dbea8d2c0ae47ed",

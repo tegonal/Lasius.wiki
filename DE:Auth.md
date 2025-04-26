@@ -34,13 +34,13 @@ Der interne OAuth2 Provider kann entweder mittels Umgebungsvariablen oder mit ei
 
 #### Konfiguration
 
-| Umgebungsvariable                          | Beschreibung                                                                                                                                           |
-| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| LASIUS_OAUTH_PROVIDER_ENABLED              | Aktivieren oder deaktivieren des internen OAuth2 Providers                                                                                             |
-| LASIUS_OAUTH_PROVIDER_ALLOW_REGISTER_USERS | Ermöglicht das Registrieren von neuen Benutzern auf dem internen OAuth Provider                                                                        |
-| LASIUS_OAUTH_CLIENT_ID                     | Client ID der Frontend Applikation. Es wird empfohlen, je Anwendungsfall eine eigene id zu verwenden                                                   |
-| LASIUS_OAUTH_CLIENT_SECRET                 | Client Secret der Frontend Applikation. Es wird empfohlen, je Anwendungsfall eine eigenes Secret zu verwenden                                          |
-| LASIUS_INTERNAL_JWT_PRIVATE_KEY            | Schlüssel, welcher für das Signieren des internen JWT Tokens verwendet wird. Es wird empfolgen, je Anwendungsfall einen eigenen Schlüssel zu verwenden |
+| Umgebungsvariable                               | Beschreibung                                                                                                                                           |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| LASIUS\_OAUTH\_PROVIDER\_ENABLED                | Aktivieren oder deaktivieren des internen OAuth2 Providers                                                                                             |
+| LASIUS\_OAUTH\_PROVIDER\_ALLOW\_REGISTER\_USERS | Ermöglicht das Registrieren von neuen Benutzern auf dem internen OAuth Provider                                                                        |
+| LASIUS\_OAUTH\_CLIENT\_ID                       | Client ID der Frontend Applikation. Es wird empfohlen, je Anwendungsfall eine eigene id zu verwenden                                                   |
+| LASIUS\_OAUTH\_CLIENT\_SECRET                   | Client Secret der Frontend Applikation. Es wird empfohlen, je Anwendungsfall eine eigenes Secret zu verwenden                                          |
+| LASIUS\_INTERNAL\_JWT\_PRIVATE\_KEY             | Schlüssel, welcher für das Signieren des internen JWT Tokens verwendet wird. Es wird empfolgen, je Anwendungsfall einen eigenen Schlüssel zu verwenden |
 
 Weitere Parameter wie Lifespan des JWT Tokens müssen mittels separater Backend-Konfiguration definiert werden. Die entsprechenden Standardwerte in der Sektion `lasius.security.oauth-2-provider` aus der [application.conf](https://github.com/tegonal/Lasius/blob/main/backend/conf/application.conf) Konfiguration können dabei entsprechend überschrieben werden.
 
@@ -48,34 +48,34 @@ Weitere Parameter wie Lifespan des JWT Tokens müssen mittels separater Backend-
 
 Damit eine Authentisierung via öffentlicher [Gitlab](https://gitlab.com) Instanz oder eine self-hosted Instanz aktiviert werden, muss die Applikation auf der entsprechenden Instanz registriert werden:
 
-https://gitlab.com/-/profile/applications
+<https://gitlab.com/-/profile/applications>
 
 Die Callback-Url muss wie folgt erfasst werden: `https://<hostname>/api/auth/callback/gitlab`, wobei `<hostname>` mit dem öffentlich erreichbaren Namen der Instanz ersetzt werden muss. Die Applikation benötigt die Scopes `openid` und `email`.
 
 Danach kann die Gitlab-Integration über folgende Umgebungsvariablen konfiguriert werden, insofern der Anbieter in der Backend-Konfiguration erfasst wurde:
 
-| Umgebungsvariable                          | Beschreibung                                                                     |
-| ------------------------------------------ | -------------------------------------------------------------------------------- |
-| GITLAB_OAUTH_URL (optional)                | Url der Gitlab Instanz, welche als Authentication Provider verwendet werden soll |
-| GITLAB_OAUTH_CLIENT_ID                     | Client Id der bei Gitlab registrierten Applikation                               |
-| GITLAB_OAUTH_CLIENT_SECRET                 | Client secret der bei Gitlab registrierten Applikation                           |
-| GITLAB_OAUTH_INTROSPECTION_PATH (optional) | Pfad für den Introspection Endpoint zur Prüfung des Access Tokens                |
-| GITLAB_OAUTH_USER_INFO_PATH (optional)     | Pfad für das Laden des Benutzerprofils                                           |
+| Umgebungsvariable                             | Beschreibung                                                                     |
+| --------------------------------------------- | -------------------------------------------------------------------------------- |
+| GITLAB\_OAUTH\_URL (optional)                 | Url der Gitlab Instanz, welche als Authentication Provider verwendet werden soll |
+| GITLAB\_OAUTH\_CLIENT\_ID                     | Client Id der bei Gitlab registrierten Applikation                               |
+| GITLAB\_OAUTH\_CLIENT\_SECRET                 | Client secret der bei Gitlab registrierten Applikation                           |
+| GITLAB\_OAUTH\_INTROSPECTION\_PATH (optional) | Pfad für den Introspection Endpoint zur Prüfung des Access Tokens                |
+| GITLAB\_OAUTH\_USER\_INFO\_PATH (optional)    | Pfad für das Laden des Benutzerprofils                                           |
 
 ### Github
 
 Für die Integration von [Github](https://github.com) als Authentication Provider muss die OAuth Applikation bei github erfasst werden:
 
-https://github.com/settings/developers
+<https://github.com/settings/developers>
 
 Die Callback-Url muss wie folgt erfasst werden: `https://<hostname>/api/auth/callback/github`, wobei `<hostname>` mit dem öffentlich erreichbaren Namen der Instanz ersetzt werden muss.
 
 Danach kann die Github-Integration über folgende Umgebungsvariablen konfiguriert werden, insofern der Anbieter in der Backend-Konfiguration erfasst wurde:
 
-| Umgebungsvariable          | Beschreibung                                           |
-| -------------------------- | ------------------------------------------------------ |
-| GITHUB_OAUTH_CLIENT_ID     | Client Id der bei Github registrierten Applikation     |
-| GITHUB_OAUTH_CLIENT_SECRET | Client secret der bei Github registrierten Applikation |
+| Umgebungsvariable             | Beschreibung                                           |
+| ----------------------------- | ------------------------------------------------------ |
+| GITHUB\_OAUTH\_CLIENT\_ID     | Client Id der bei Github registrierten Applikation     |
+| GITHUB\_OAUTH\_CLIENT\_SECRET | Client secret der bei Github registrierten Applikation |
 
 ### Keycloak
 
@@ -85,14 +85,15 @@ Die Callback-Url muss wie folgt erfasst werden: `https://<hostname>/api/auth/cal
 
 Danach kann die Keycloak Instanz über folgende Umgebungsvariablen konfiguriert werden, insofern der Anbieter in der Backend-Konfiguration erfasst wurde:
 
-| Umgebungsvariable            | Beschreibung                                |
-| ---------------------------- | ------------------------------------------- |
-| KEYCLOAK_OAUTH_URL           | Url der Keycloak Instanz                    |
-| KEYCLOAK_OAUTH_CLIENT_ID     | Client Id der registrierten Applikation     |
-| KEYCLOAK_OAUTH_CLIENT_SECRET | Client secret der registrierten Applikation |
+| Umgebungsvariable               | Beschreibung                                |
+| ------------------------------- | ------------------------------------------- |
+| KEYCLOAK\_OAUTH\_URL            | Url der Keycloak Instanz                    |
+| KEYCLOAK\_OAUTH\_CLIENT\_ID     | Client Id der registrierten Applikation     |
+| KEYCLOAK\_OAUTH\_CLIENT\_SECRET | Client secret der registrierten Applikation |
 
 Zusätzlich kann die Integration im Frontend über folgende Umgebungsvariabeln individualisiert werden:
-| Umgebungsvariable | Beschreibung |
-|---|--|
-| KEYCLOAK_OAUTH_PROVIDER_NAME | Name in der Liste der Authentication Providers |
-| KEYCLOAK_OAUTH_PROVIDER_ICON | Pfad auf ein spezifisches Icon. Dieses muss im Frontend eingebunden werden, entweder durch einen eigenen Build oder durch das Einbinden einer lokalen Datei beim Starten eines Docker Images |
+
+| Umgebungsvariable               | Beschreibung                                                                                                                                                                                 |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| KEYCLOAK\_OAUTH\_PROVIDER\_NAME | Name in der Liste der Authentication Providers                                                                                                                                               |
+| KEYCLOAK\_OAUTH\_PROVIDER\_ICON | Pfad auf ein spezifisches Icon. Dieses muss im Frontend eingebunden werden, entweder durch einen eigenen Build oder durch das Einbinden einer lokalen Datei beim Starten eines Docker Images |

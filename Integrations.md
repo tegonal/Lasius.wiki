@@ -1,4 +1,4 @@
-[DE](DE%3AIntegrations)
+[DE](DE%3AIntegrations.md)
 
 # Integrations
 
@@ -148,6 +148,7 @@ To set up this integration, you need to add an entry to the `PlaneConfig` table 
 ```
 
 As an example:
+
 ```mongosh
   db.PlaneConfig.insertOne({
 	"name" : "Plane Integration",
@@ -319,6 +320,7 @@ To configure this integration, you'll need to add an entry to the `GitlabConfig`
 ```
 
 As an example:
+
 ```mongosh
   db.GitlabConfig.insertOne({
 	"_id" : "63031f5b6dbea8d2c0ae47ed",
@@ -356,4 +358,3 @@ As an example:
 ## Jira
 
 ℹ️ Warning: The Jira integration uses a deprecated API version and must be updated before use to ensure compatibility.
-
