@@ -2,19 +2,19 @@
 
 # Projekte
 
-Zeitbuchungen werden nebst der [Organisation](DE%253AOrganisations) ebenfalls einem Projekt zugeordnet. Ein Projekt besteht dabei lediglich aus einer frei wählbaren Bezeichnung.
+Zeitbuchungen werden nebst der [Organisation](DE%3AOrganisations) ebenfalls einem Projekt zugeordnet. Ein Projekt besteht dabei lediglich aus einer frei wählbaren Bezeichnung.
 
 ## Rollen und Berechtigungen für Projekte
 
 In einer Organisation bestehen die Rollen `Member` und `Administrator`. Benutzer mit der Rolle `Member` stehen dabei folgende Funktionen zur Verfügung:
 
-* Erfassen und verwalten eigener Zeitbuchungen innerhalb dieses Projektes
-* Verlassen des Projektes
+- Erfassen und verwalten eigener Zeitbuchungen innerhalb dieses Projektes
+- Verlassen des Projektes
 
 Ein `Administrator` besitzt zudem folgende _zusätzlichen_ Funktionen:
 
-* Verwalten der Mitgliedschaften innerhalb des Projektes
-* Einsehen und exportieren der Zeitbuchungen und Statistiken aller Benutzer, welche innerhalb dieses Projektes erstellt wurden
+- Verwalten der Mitgliedschaften innerhalb des Projektes
+- Einsehen und exportieren der Zeitbuchungen und Statistiken aller Benutzer, welche innerhalb dieses Projektes erstellt wurden
 
 ## Zugewiesene Projekte verwalten
 
@@ -42,7 +42,7 @@ Der Administrator kann in dieser Ansicht ebenfalls neue Projekte für diese Orga
 Weitere Aktionen werten im Menu (3) angeboten und umfassen (von rechts nach links):
 
 1. Projekt deaktivieren
-2. [Tag und Tag Gruppen Zurordnung des Projektes bearbeiten](DE%3ATags)
+2. [Tag und Tag Gruppen Zurordnung des Projektes bearbeiten](DE%3ATags.md#erfassen-von-tags-und-tag-gruppen)
 3. Exportieren aller Zeitbuchungen der Organisation
 4. Anzeigen der Organisations-Statistiken (Noch nicht implementiert)
 5. [Mitgliedschaft der Organisation verwalten](#benutzer-einladen)
@@ -65,7 +65,7 @@ Nach erfolgreicher Anmeldung kann der Benutzer die Einladung akzeptieren oder ab
 
 Wird ein Benutzer einer anderen Organisation zu einem Projekt hinzugefügt, dann gilt:
 
-* Der Benutzer sieht das Projekt in seinen [zugewiesenen Projekten](#zugewiesene-projekte-verwalten) und kann darauf eigene Zeitbuchungen verwalten
-* Die Zeitbuchungen dieses Benutzers werden bei den Projekt-Zeitbuchungen (Export und Statistiken) ebenfalls berücksichtigt
-* Die Zeitbuchungen dieses Benutzers und Projektes sind in den Organisations-Zeitbuchungen des Benutzers ersichtlich
-* Die Zeitbuchungen dieses Benutzers sind in den Organisations-Zeitbuchungen des Projektes **nicht** ersichtlich
+- Der Benutzer sieht das Projekt in seinen [zugewiesenen Projekten](#zugewiesene-projekte-verwalten) und kann darauf eigene Zeitbuchungen verwalten
+- Die Zeitbuchungen dieses Benutzers werden bei den Projekt-Zeitbuchungen (Export und Statistiken) ebenfalls berücksichtigt
+- Die Zeitbuchungen dieses Benutzers und Projektes sind in den Organisations-Zeitbuchungen des Benutzers ersichtlich
+- Die Zeitbuchungen dieses Benutzers sind in den Organisations-Zeitbuchungen des Projektes **nicht** ersichtlich

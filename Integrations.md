@@ -1,4 +1,4 @@
-[DE](DE%3AIntegrations.md)
+[DE](DE%3AIntegrations)
 
 # Integrations
 
@@ -173,7 +173,7 @@ As an example:
 					],
 					"useMilestone" : false,
 					"useTitle" : false,
-					"includeOnlyIssuesWithState" : [ 
+					"includeOnlyIssuesWithState" : [
                       "Backlog",
                       "Todo",
                       "In Progress"
@@ -215,9 +215,7 @@ To configure this integration, you'll need to add an entry to the `GitlabConfig`
           "description": "Long living accesstoken to the linked gitlab project"
         }
       },
-      "required": [
-        "accessToken"
-      ]
+      "required": ["accessToken"]
     },
     "settings": {
       "type": "object",
@@ -227,9 +225,7 @@ To configure this integration, you'll need to add an entry to the `GitlabConfig`
           "description": "Interval in millis to check for new issues"
         }
       },
-      "required": [
-        "checkFrequency"
-      ]
+      "required": ["checkFrequency"]
     },
     "projects": {
       "type": "array",
@@ -279,11 +275,11 @@ To configure this integration, you'll need to add an entry to the `GitlabConfig`
                     },
                     "useMilestone": {
                       "type": "boolean",
-                      "description": "If true, add milestone name as tag",
+                      "description": "If true, add milestone name as tag"
                     },
                     "useTitle": {
                       "type": "boolean",
-                      "description": "If true, add issue title as tag",
+                      "description": "If true, add issue title as tag"
                     }
                   },
                   "required": [
@@ -294,28 +290,15 @@ To configure this integration, you'll need to add an entry to the `GitlabConfig`
                   ]
                 }
               },
-              "required": [
-                "gitlabProjectId",
-                "tagConfiguration"
-              ]
+              "required": ["gitlabProjectId", "tagConfiguration"]
             }
           },
-          "required": [
-            "projectId",
-            "settings"
-          ]
+          "required": ["projectId", "settings"]
         }
       ]
     }
   },
-  "required": [
-    "_id",
-    "name",
-    "baseUrl",
-    "auth",
-    "settings",
-    "projects"
-  ]
+  "required": ["_id", "name", "baseUrl", "auth", "settings", "projects"]
 }
 ```
 

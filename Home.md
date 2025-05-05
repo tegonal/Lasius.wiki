@@ -9,12 +9,12 @@ This page is intended to provide basic documentation for users and administrator
 
 ## Users
 
-* [Tags and Tag-Groups](Tags.md)
-* [Manage Organizations](Organizations.md)
-* [Manage Projects](Projects.md)
-* [Statistics](Statistics.md)
+- [Tags and Tag-Groups](Tags)
+- [Manage Organizations](Organizations)
+- [Manage Projects](Projects)
+- [Statistics](Statistics)
 
 ## Administrators
 
-* [Authentication](Auth.md)
-* [Integrations](Integrations.md)
+- [Authentication](Auth)
+- [Integrations](Integrations)

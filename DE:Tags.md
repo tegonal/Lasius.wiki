@@ -14,7 +14,7 @@ Die Liste der Verfügbaren Tags kann auch mittels Unten-Pfeiltaste oder der Leer
 
 _Wir beim manuellen Erfassen der gleiche Text als Tag eingegeben, wird dies als gleiches Tag identifiziert._
 
-Durch das Konfigurieren einer [Integration](DE%3AIntegrations.md) können zudem automatisch Tags aus einer Drittapplikation wie Gitlab, Plane oder Jira zur Auswahl zur Verfügung gestellt werden. Bei extern definierten Tags wird zudem ein Link hinter dem Tag hinterlegt, so dass beim Klicken in die entsprechende Applikation referenziert werden kann.
+Durch das Konfigurieren einer [Integration](DE%3AIntegrations) können zudem automatisch Tags aus einer Drittapplikation wie Gitlab, Plane oder Jira zur Auswahl zur Verfügung gestellt werden. Bei extern definierten Tags wird zudem ein Link hinter dem Tag hinterlegt, so dass beim Klicken in die entsprechende Applikation referenziert werden kann.
 
 ## Nutzen von Tags
 
