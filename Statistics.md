@@ -10,10 +10,10 @@ The statistics are pre-calculated by the Lasius backend for optimal performance 
 
 A time booking is always assigned to the following four units:
 
-- A user
-- An organization
-- A project
-- Optionally, one or more tags and/or tag groups.
+*   A user
+*   An organization
+*   A project
+*   Optionally, one or more tags and/or tag groups.
 
 Based on these units, different views and exports of time bookings are available to the user, depending on their role within the project or organization.
 
@@ -25,23 +25,23 @@ Each user can view and export their own time bookings.
 
 ![User statistics layout](images/Lasius_Stats_User.png)
 
-1. Displayed statistics can be filtered.
-2. Total time bookings
-3. Timeline of time bookings, grouped by projects or [tags](#tags)
-4. Aggregated time bookings by projects
-5. Aggregated time bookings by [tags](#tags)
+1.  Displayed statistics can be filtered.
+2.  Total time bookings
+3.  Timeline of time bookings, grouped by projects or [tags](#tags)
+4.  Aggregated time bookings by projects
+5.  Aggregated time bookings by [tags](#tags)
 
 #### Organization
 
-The organization statistics include all time bookings recorded in the context of the selected organization. This includes time bookings from projects [shared with a user from another organization](Projects.md#inviting-users).
+The organization statistics include all time bookings recorded in the context of the selected organization. This includes time bookings from projects [shared with a user from another organization](Projects#inviting-users).
 
 ![Organization statistics layout](images/Lasius_Stats_Org.png)
 
-1. Displayed statistics can be filtered.
-2. Total time bookings
-3. Timeline of time bookings, grouped by [tags](#tags) or users
-4. Aggregated time bookings by projects or users
-5. Aggregated time bookings by [tags](#tags)
+1.  Displayed statistics can be filtered.
+2.  Total time bookings
+3.  Timeline of time bookings, grouped by [tags](#tags) or users
+4.  Aggregated time bookings by projects or users
+5.  Aggregated time bookings by [tags](#tags)
 
 #### Projects
 
@@ -51,7 +51,7 @@ Project statistics are available as pre-calculated data via API in the Lasius ba
 
 Statistics by [tags](Tags) show aggregated values of time bookings according to the assigned `tags`. Since a time booking can be assigned to one or more tags/tag groups, the value of the time booking is considered in **all** assigned tag aggregations.
 
-This means that the sum of aggregated time bookings by tags does _not_ correspond to the sum of all time bookings, as the same time booking can be counted multiple times.
+This means that the sum of aggregated time bookings by tags does *not* correspond to the sum of all time bookings, as the same time booking can be counted multiple times.
 
 The statistics by tags are intended to show a relationship between individual `tags` (e.g., `Billable` vs. `Non-billable`).
 

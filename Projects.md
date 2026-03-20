@@ -8,13 +8,13 @@ Time bookings are associated not only with an [organization](Organisations) but 
 
 Within an organization, there are two roles: `Member` and `Administrator`. Users with the `Member` role have access to the following functions:
 
-- Record and manage their own time bookings within this project
-- Leave the project
+*   Record and manage their own time bookings within this project
+*   Leave the project
 
 An `Administrator` has the following additional functions:
 
-- Manage memberships within the project
-- View and export time bookings and statistics for all users who have created them within this project
+*   Manage memberships within the project
+*   View and export time bookings and statistics for all users who have created them within this project
 
 ## Managing assigned projects
 
@@ -41,11 +41,11 @@ As an administrator of an organization, you can manage all projects associated w
 In this view, the administrator can also create new projects for this organization (2).
 Additional actions are offered in the menu (3) and include (from right to left):
 
-1. Deactivate project
-2. [Edit project tag and tag group assignment](Tags.md#managing-tags-and-tag-groups)
-3. Export all time bookings for the organization
-4. Display organization statistics (Not yet implemented)
-5. [Manage organization membership](#inviting-users)
+1.  Deactivate project
+2.  [Edit project tag and tag group assignment](Tags#managing-tags-and-tag-groups)
+3.  Export all time bookings for the organization
+4.  Display organization statistics (Not yet implemented)
+5.  [Manage organization membership](#inviting-users)
 
 ### Inviting users
 
@@ -65,7 +65,7 @@ After successful login, the user can accept or decline the invitation. If the us
 
 When a user from another organization is added to a project, the following applies:
 
-- The user sees the project in their [assigned projects](#managing-assigned-projects) and can manage their own time bookings for it
-- The user's time bookings are included in the project's time bookings (export and statistics)
-- The user's time bookings for this project are visible in the user's organization time bookings
-- The user's time bookings are **not** visible in the project's organization time bookings
+*   The user sees the project in their [assigned projects](#managing-assigned-projects) and can manage their own time bookings for it
+*   The user's time bookings are included in the project's time bookings (export and statistics)
+*   The user's time bookings for this project are visible in the user's organization time bookings
+*   The user's time bookings are **not** visible in the project's organization time bookings

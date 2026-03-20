@@ -8,14 +8,14 @@ Lasius enables users to record time bookings across multiple organizations. An o
 
 Within an organization, there are two roles: `Member` and `Administrator`. Users with the `Member` role have access to the following functions:
 
-- Switching between organizations
-- Recording and managing their own time bookings within the organization
+*   Switching between organizations
+*   Recording and managing their own time bookings within the organization
 
 An `Administrator` has additional functions:
 
-- Managing memberships within the organization
-- Managing projects within the organization
-- Viewing and exporting time bookings and statistics for all users within the organization
+*   Managing memberships within the organization
+*   Managing projects within the organization
+*   Viewing and exporting time bookings and statistics for all users within the organization
 
 ## Personal organization
 

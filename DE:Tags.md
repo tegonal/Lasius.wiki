@@ -12,7 +12,7 @@ Beim Erfassen einer Zeitbuchung können entweder manuelle Tags erstellt werden, 
 
 Die Liste der Verfügbaren Tags kann auch mittels Unten-Pfeiltaste oder der Leertaste geöffnet werden.
 
-_Wir beim manuellen Erfassen der gleiche Text als Tag eingegeben, wird dies als gleiches Tag identifiziert._
+*Wir beim manuellen Erfassen der gleiche Text als Tag eingegeben, wird dies als gleiches Tag identifiziert.*
 
 Durch das Konfigurieren einer [Integration](DE%3AIntegrations) können zudem automatisch Tags aus einer Drittapplikation wie Gitlab, Plane oder Jira zur Auswahl zur Verfügung gestellt werden. Bei extern definierten Tags wird zudem ein Link hinter dem Tag hinterlegt, so dass beim Klicken in die entsprechende Applikation referenziert werden kann.
 
@@ -22,13 +22,13 @@ Die den Zeitbuchungen zugeordneten Tags sind bei der aktuellen Zeitbuchungen und
 ![Tags in Zeitbuchungen](images/Lasius_TimeBooking_List_Bookings.png)
 ![Tags in Zeitbuchungen](images/Lasius_TimeBooking_List_Tags.png)
 
-Andererseits werden die Tags auch dazu genutzt, um Zeitbuchungen in den [Statistiken](DE%3AStatistis.md#Tags) automatisch zu gruppieren und so einen schnellen Überblick über Zeitbuchungen zur Verfügung zu stellen.
+Andererseits werden die Tags auch dazu genutzt, um Zeitbuchungen in den [Statistiken](DE%3AStatistis#Tags) automatisch zu gruppieren und so einen schnellen Überblick über Zeitbuchungen zur Verfügung zu stellen.
 
 ## Tag-Gruppen
 
 Tag-Gruppen ist, wie der Name bereits aussagt, eine Gruppierung von mehreren `Tags`, welche zusammengefasst unter einem Namen angezeigt werden. In der Auswahlliste der zur Verfügung stehenden Tags sowie in der Listen der Zeitbuchungen werden Tag-Gruppen nur unter dem Gruppen-Namen angezeigt.
 
-Die entsprechende Zugewiesene Zeitbuchung wird dabei aber automatisch allen in der Tag-Gruppe inkludierten `Tags` zugewiesen, so dass diese in den [Statistiken](DE%3AStatistis.md#Tags) bei allen `Tags` berücksichtigt werden.
+Die entsprechende Zugewiesene Zeitbuchung wird dabei aber automatisch allen in der Tag-Gruppe inkludierten `Tags` zugewiesen, so dass diese in den [Statistiken](DE%3AStatistis#Tags) bei allen `Tags` berücksichtigt werden.
 
 Ein kleines Beispiel soll dies Verdeutlichen. Es werden zwei Tag-Gruppen `Kundenprojekte` und `Support` erfasst. Beiden Tag-Gruppen wird das Tag `Verrechenbar`und weitere Tags hinzugefügt. Zeitbuchungen beider Tag-Gruppen werden dabei automatisch dem Tag `Verrechenbar` zugewiesen.
 
@@ -40,8 +40,8 @@ Tags und Tag-Gruppen können als Organisations-Administrator unter dem Menupunkt
 
 Dabei können:
 
-1. Ein Standardset von Tag-Gruppen einem Projekt zugewiesen werden
-2. Tag-Gruppen manuell erstellt, gelöscht oder bearbeitet werden
-3. Einzelne Tags erstellt oder gelöscht werden
+1.  Ein Standardset von Tag-Gruppen einem Projekt zugewiesen werden
+2.  Tag-Gruppen manuell erstellt, gelöscht oder bearbeitet werden
+3.  Einzelne Tags erstellt oder gelöscht werden
 
 ![Verwalten von Tags](images/Lasius_TimeBooking_Manage_Tags2.png)

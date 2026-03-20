@@ -10,10 +10,10 @@ Die Statistiken werden dabei zur optimalen Performance vorberechnet vom Lasius B
 
 Eine Zeitbuchung wird immer den folgenden vier Einheiten zugeordnet:
 
-- Einen Benutzer
-- Einer Organisation
-- Einem Projekt
-- Keinem, einem oder mehreren Tag und/oder Tag-Gruppen
+*   Einen Benutzer
+*   Einer Organisation
+*   Einem Projekt
+*   Keinem, einem oder mehreren Tag und/oder Tag-Gruppen
 
 Auf Basis dieser Einheiten stehen dem Benutzer je nach Rolle innerhalb des Projektes oder der Organisation verschiedene Ansichten und Exporte auf die Zeitbuchungen zur Verfügung.
 
@@ -25,23 +25,23 @@ Jeder Benutzer kann seine eigenen Zeitbuchungen einsehen und exportieren.
 
 ![Aufbau Benutzer-Statistiken](images/Lasius_Stats_User.png)
 
-1. Angezeigte Statistiken können gefiltert werden.
-2. Total der Zeitbuchungen
-3. Zeitlicher Verlauf der Zeitbuchungen, aggregiert nach Projekten oder [Tags](#tags)
-4. Aggregierte Zeitbuchungen nach Projekten
-5. Aggregierte Zeitbuchungen nach [Tags](#tags)
+1.  Angezeigte Statistiken können gefiltert werden.
+2.  Total der Zeitbuchungen
+3.  Zeitlicher Verlauf der Zeitbuchungen, aggregiert nach Projekten oder [Tags](#tags)
+4.  Aggregierte Zeitbuchungen nach Projekten
+5.  Aggregierte Zeitbuchungen nach [Tags](#tags)
 
 #### Organisation
 
-Die Statistiken der Organisation beinhalten alle Zeitbuchungen, welche im Kontext der ausgewählten Organisation erfasst wurden. Dies beinhaltet auch Zeitbuchungen von Projekten, welche von einer anderen Organisation mit [einem Benutzer dieser Organisation geteilt](DE%3AProjects.md#benutzer-einladen) wurden.
+Die Statistiken der Organisation beinhalten alle Zeitbuchungen, welche im Kontext der ausgewählten Organisation erfasst wurden. Dies beinhaltet auch Zeitbuchungen von Projekten, welche von einer anderen Organisation mit [einem Benutzer dieser Organisation geteilt](DE%3AProjects#benutzer-einladen) wurden.
 
 ![Aufbau Orgamnisations-Statistiken](images/Lasius_Stats_Org.png)
 
-1. Angezeigte Statistiken können gefiltert werden.
-2. Total der Zeitbuchungen
-3. Zeitlicher Verlauf der Zeitbuchungen, aggregiert nach [Tags](#tags) oder Benutzer
-4. Aggregierte Zeitbuchungen nach Projekten oder Benutzer
-5. Aggregierte Zeitbuchungen nach [Tags](#tags)
+1.  Angezeigte Statistiken können gefiltert werden.
+2.  Total der Zeitbuchungen
+3.  Zeitlicher Verlauf der Zeitbuchungen, aggregiert nach [Tags](#tags) oder Benutzer
+4.  Aggregierte Zeitbuchungen nach Projekten oder Benutzer
+5.  Aggregierte Zeitbuchungen nach [Tags](#tags)
 
 #### Projekte
 
@@ -51,7 +51,7 @@ Die Projekt-Statistiken stehen als vorberechnete Daten mittels API im Lasius-Bac
 
 Statistiken nach [Tags](DE%3ATags) zeigen aggregierte Werte der Zeitbuchungen nach den zugeordneten `Tags`. Da eine Zeitbuchung einem oder mehreren Tags/Tag-Gruppen zugeordnet werden kann, wir der Wert der Zeitbuchung bei **allen** zugeordneten Tag-Aggregationen berücksichtigt.
 
-Dies bedeutet, dass die Summe der aggregierten Zeitbuchungen nach Tags _nicht_ der Summer aller Zeitbuchungen entspricht, da die gleiche Zeitbuchung mehrfach einberechnet werden kann.
+Dies bedeutet, dass die Summe der aggregierten Zeitbuchungen nach Tags *nicht* der Summer aller Zeitbuchungen entspricht, da die gleiche Zeitbuchung mehrfach einberechnet werden kann.
 
 Die Statistiken nach `Tags` sollen lediglich eine Relation zu den einzelnen `Tags` untereinander aufzeigen (bspw. `Verrechnbar` vs. `Nicht verrechenbar`)
 

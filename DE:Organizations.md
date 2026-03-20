@@ -8,14 +8,14 @@ Lasius ermöglicht das Erfassen von Zeitbuchungen einer Person in mehreren Organ
 
 In einer Organisation bestehen die Rollen `Member` und `Administrator`. Benutzer mit der Rolle `Member` stehen dabei folgende Funktionen zur Verfügung:
 
-- Wechseln der Organisation
-- Erfassen und verwalten eigener Zeitbuchungen innerhalb dieser Organisation
+*   Wechseln der Organisation
+*   Erfassen und verwalten eigener Zeitbuchungen innerhalb dieser Organisation
 
-Ein `Administrator` besitzt zudem folgende _zusätzlichen_ Funktionen:
+Ein `Administrator` besitzt zudem folgende *zusätzlichen* Funktionen:
 
-- Verwalten der Mitgliedschaften in einer Organisation
-- Verwalten der Projekte in einer Organisation
-- Einsehen und exportieren der Zeitbuchungen und Statistiken aller Benutzer, welche innerhalb dieser Organisation erstellt wurden
+*   Verwalten der Mitgliedschaften in einer Organisation
+*   Verwalten der Projekte in einer Organisation
+*   Einsehen und exportieren der Zeitbuchungen und Statistiken aller Benutzer, welche innerhalb dieser Organisation erstellt wurden
 
 ## Persönliche Organisation
 
